@@ -1,0 +1,12 @@
+# AI Fitness Trainer - Required Packages
+
+# Core packages
+opencv-python>=4.5.0
+mediapipe>=0.10.0
+numpy>=1.19.0
+
+# Audio support for yoga module
+pyttsx3>=2.90
+
+# Optional: For better audio quality on Windows
+# pywin32>=300  # Uncomment if on Windows
